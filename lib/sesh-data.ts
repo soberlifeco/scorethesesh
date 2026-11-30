@@ -122,6 +122,15 @@ export const SESH_DATA: Sesh[] = [
   { sesh: 110, music: 0, substances: 4, cat3: 8, hangover: 10, cat5: 7, total: 29, maxScore: 50, instagram: "https://www.instagram.com/soberlifetom/reel/Df7rOZAz6hi/" },
   { sesh: 111, music: 5, substances: 7, cat3: 8, hangover: 10, cat5: 4, total: 34, maxScore: 50, instagram: "https://www.instagram.com/soberlifetom/reel/Df-QBFGzyLw/" },
   { sesh: 112, music: 10, substances: 10, cat3: 9, hangover: 10, cat5: 4, total: 43, maxScore: 50, instagram: "https://www.instagram.com/soberlifetom/reel/DgA0u_yT155/" },
+  { sesh: 113, music: 8, substances: 8, cat3: 9, hangover: 10, cat5: 2, total: 37, maxScore: 50, instagram: "https://www.instagram.com/soberlifetom/reel/DgDZhjNT4nw/" },
+  { sesh: 114, music: 0, substances: 2, cat3: 4, hangover: 0, cat5: 7, total: 13, maxScore: 50, instagram: "https://www.instagram.com/soberlifetom/reel/DgF-UxcTG8K/" },
+  { sesh: 115, music: 0, substances: 7, cat3: 8, hangover: 3, cat5: 10, total: 28, maxScore: 50, instagram: "https://www.instagram.com/soberlifetom/reel/DgIjICLTeto/" },
+  { sesh: 116, music: 0, substances: 6, cat3: 3, hangover: 0, cat5: 7, total: 16, maxScore: 50, instagram: "https://www.instagram.com/soberlifetom/reel/DgLH-cAzW4U/" },
+  { sesh: 117, music: 8, substances: 7, cat3: 7, hangover: 6, cat5: 6, total: 34, maxScore: 50, instagram: "https://www.instagram.com/soberlifetom/reel/DgNsyc_TEZJ/" },
+  { sesh: 118, music: 5, substances: 8, cat3: 8, hangover: 9, cat5: 3, total: 33, maxScore: 50, instagram: "https://www.instagram.com/soberlifetom/reel/DgQei5CN7qI/" },
+  { sesh: 119, music: 7, substances: 9, cat3: 8, hangover: 0, cat5: 2, total: 26, maxScore: 50, instagram: "https://www.instagram.com/soberlifetom/reel/DgSvfVYznlX/" },
+  { sesh: 120, music: 2, substances: 0, cat3: -7, hangover: -10, cat5: 10, total: -5, maxScore: 50, instagram: "https://www.instagram.com/soberlifetom/reel/DgVXjEENTJt/" },
+  { sesh: 121, music: 10, substances: 10, cat3: 9, hangover: 10, cat5: 6, total: 45, maxScore: 50, instagram: "https://www.instagram.com/soberlifetom/reel/DgX_5UDT3GG/" },
 ];
 
 /** Highest sesh number logged so far; derived so new seshes never need a code change elsewhere. */
